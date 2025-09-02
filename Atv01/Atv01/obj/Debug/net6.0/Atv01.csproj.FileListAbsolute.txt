@@ -1,0 +1,15 @@
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.csproj.AssemblyReference.cache
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.GeneratedMSBuildEditorConfig.editorconfig
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.AssemblyInfoInputs.cache
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.AssemblyInfo.cs
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.csproj.CoreCompileInputs.cache
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\bin\Debug\net6.0\Atv01.exe
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\bin\Debug\net6.0\Atv01.deps.json
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\bin\Debug\net6.0\Atv01.runtimeconfig.json
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\bin\Debug\net6.0\Atv01.dll
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\bin\Debug\net6.0\Atv01.pdb
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.dll
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\refint\Atv01.dll
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.pdb
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\Atv01.genruntimeconfig.cache
+D:\GuilhermeFerrari\ListaAtv\Atv01\Atv01\Atv01\obj\Debug\net6.0\ref\Atv01.dll
